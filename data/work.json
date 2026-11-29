@@ -3,7 +3,8 @@
     {
       "title": "ZZ editor test",
       "client": "Test client",
-      "desc": "Temporary test item, will be deleted."
+      "desc": "Temporary test item, will be deleted.",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
     }
   ]
 }
