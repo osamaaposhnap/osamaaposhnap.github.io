@@ -1,0 +1,79 @@
+media:
+  - name: work-designs
+    label: Designs images
+    input: work/designs
+    output: /work/designs
+  - name: work-reels
+    label: Reels videos
+    input: work/reels
+    output: /work/reels
+  - name: work-ads
+    label: Ad campaign files
+    input: work/ads
+    output: /work/ads
+  - name: client-logos
+    label: Client logos
+    input: clients
+    output: /clients
+content:
+  - name: work
+    label: Our Work (Designs, Reels, Ad Campaigns)
+    type: file
+    path: data/work.json
+    format: json
+    fields:
+      - name: designs
+        label: Designs
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: client, label: Client name, type: string }
+          - { name: desc, label: Description, type: text }
+          - { name: file, label: Photo or video file, type: image, options: { media: work-designs } }
+          - { name: link, label: Or video link (YouTube / Instagram), type: string }
+      - name: reels
+        label: Reels
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: client, label: Client name, type: string }
+          - { name: desc, label: Description, type: text }
+          - { name: file, label: Video file, type: file, options: { media: work-reels } }
+          - { name: link, label: Or video link (YouTube / Instagram), type: string }
+      - name: ads
+        label: Ad Campaigns
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: client, label: Client name, type: string }
+          - { name: desc, label: Description, type: text }
+          - { name: file, label: Image or video file, type: file, options: { media: work-ads } }
+          - { name: link, label: Or video link (YouTube / Instagram), type: string }
+  - name: clients
+    label: Client logos
+    type: file
+    path: data/clients.json
+    format: json
+    fields:
+      - name: clients
+        label: Logos
+        type: image
+        list: true
+        options: { media: client-logos }
+  - name: stats
+    label: Numbers band (home page)
+    type: file
+    path: data/stats.json
+    format: json
+    fields:
+      - name: stats
+        label: Numbers
+        type: object
+        list: true
+        fields:
+          - { name: number, label: Number, type: number }
+          - { name: suffix, label: Suffix (e.g. M+ or +), type: string }
+          - { name: label, label: Label, type: string }
