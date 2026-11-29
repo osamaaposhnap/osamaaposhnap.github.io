@@ -172,5 +172,5 @@ footer{background:#060d0e;color:#8fb0af;border-top:1px solid var(--line)}
 ::selection{background:var(--teal);color:#05191a}
 @media print{body{background:var(--bg)}}
 
-.hero-logo{display:block;margin:0 auto 26px;width:min(340px,72vw);height:auto;border-radius:30px;box-shadow:0 18px 60px rgba(0,0,0,.45),0 0 0 1px rgba(69,149,150,.35)}
-.nav-logo{display:block;width:40px;height:40px;border-radius:10px}
+.hero-logo{display:block;margin:0 auto 22px;width:min(300px,70vw);height:auto;filter:drop-shadow(0 6px 30px rgba(69,149,150,.25))}
+.nav-logo{display:block;height:46px;width:auto}
