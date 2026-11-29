@@ -1,5 +1,9 @@
 {
-  "designs": [],
-  "reels": [],
-  "ads": []
+  "designs": [
+    {
+      "title": "ZZ editor test",
+      "client": "Test client",
+      "desc": "Temporary test item, will be deleted."
+    }
+  ]
 }
