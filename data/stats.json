@@ -3,22 +3,22 @@
     {
       "number": 50,
       "suffix": "M+",
-      "label": "Total Reach"
+      "label": "People reached"
     },
     {
       "number": 120,
       "suffix": "M+",
-      "label": "Video Views"
+      "label": "Video views"
     },
     {
       "number": 300,
       "suffix": "+",
-      "label": "Campaigns Delivered"
+      "label": "Campaigns run"
     },
     {
       "number": 55,
       "suffix": "+",
-      "label": "Brands Served"
+      "label": "Brands we work with"
     }
   ]
 }
