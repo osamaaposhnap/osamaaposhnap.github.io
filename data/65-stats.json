@@ -1,0 +1,24 @@
+{
+  "stats": [
+    {
+      "number": 50,
+      "suffix": "M+",
+      "label": "Total Reach"
+    },
+    {
+      "number": 120,
+      "suffix": "M+",
+      "label": "Video Views"
+    },
+    {
+      "number": 300,
+      "suffix": "+",
+      "label": "Campaigns Delivered"
+    },
+    {
+      "number": 55,
+      "suffix": "+",
+      "label": "Brands Served"
+    }
+  ]
+}
